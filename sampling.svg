@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="636" viewBox="0 0 1440 636" role="img" aria-labelledby="t d">
+<title id="t">MNIST test accuracy with 32 pixel reads</title>
+<desc id="d">Dot area shows the share of runs that read each pixel. Random anywhere, 54.91%. Random in the center, 72.69%. Peak398, 82.16%. Optimized fixed mask, 84.21%. Random scores are means across ten masks.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;dominant-baseline:central} image{image-rendering:pixelated}</style>
+<rect width="1440" height="636" rx="20" fill="#101622"/>
+<g fill="#f6fafc" font-size="32" font-weight="600" text-anchor="middle">
+<text x="44" y="52" font-size="36" text-anchor="start">Test accuracy at 32 reads</text>
+<text x="722" y="52" font-size="29" fill="#b0becf" font-weight="500" text-anchor="start">Read frequency</text>
+<circle cx="1003" cy="52" r="1.67" fill="#f6fafc"/><text x="1024" y="52" font-size="30" fill="#b0becf" font-weight="500" text-anchor="start">10%</text>
+<circle cx="1138" cy="52" r="3.73" fill="#f6fafc"/><text x="1159" y="52" font-size="30" fill="#b0becf" font-weight="500" text-anchor="start">50%</text>
+<circle cx="1273" cy="52" r="5.28" fill="#f6fafc"/><text x="1294" y="52" font-size="30" fill="#b0becf" font-weight="500" text-anchor="start">100%</text>
+<path stroke="#354156" stroke-width="2" d="M40 104H1400"/>
+<text x="195" y="157" font-size="31">Random (full)</text>
+<g transform="translate(41 199)">
+<rect width="308" height="308" rx="12" fill="#040811"/>
+<g transform="translate(5.5 5.5)scale(11)" color="#c1d4e7" fill="currentColor" stroke-linecap="round">
+<path d="M3 0h0M6 0h0M9 0h0M10 0h0M13 0h0M27 0h0M4 1h0M5 1h0M7 1h0M8 1h0M15 1h0M17 1h0M21 1h0M2 2h0M3 2h0M8 2h0M9 2h0M10 2h0M15 2h0M17 2h0M21 2h0M22 2h0M25 2h0M3 3h0M14 3h0M19 3h0M23 3h0M1 4h0M7 4h0M11 4h0M15 4h0M26 4h0M0 5h0M2 5h0M7 5h0M12 5h0M22 5h0M1 6h0M3 6h0M10 6h0M14 6h0M16 6h0M20 6h0M25 6h0M6 7h0M9 7h0M10 7h0M13 7h0M14 7h0M16 7h0M18 7h0M21 7h0M2 8h0M8 8h0M9 8h0M10 8h0M11 8h0M16 8h0M21 8h0M3 9h0M4 10h0M6 10h0M7 10h0M10 10h0M11 10h0M12 10h0M13 10h0M15 10h0M21 10h0M22 10h0M27 10h0M3 11h0M5 11h0M6 11h0M7 11h0M11 11h0M14 11h0M16 11h0M18 11h0M19 11h0M20 11h0M22 11h0M23 11h0M4 12h0M5 12h0M10 12h0M12 12h0M21 12h0M1 13h0M2 13h0M3 13h0M5 13h0M13 13h0M14 13h0M15 13h0M16 13h0M17 13h0M22 13h0M23 13h0M24 13h0M25 13h0M0 14h0M1 14h0M3 14h0M4 14h0M7 14h0M8 14h0M9 14h0M10 14h0M13 14h0M14 14h0M18 14h0M20 14h0M21 14h0M5 15h0M6 15h0M8 15h0M10 15h0M12 15h0M13 15h0M16 15h0M23 15h0M25 15h0M26 15h0M27 15h0M0 16h0M2 16h0M3 16h0M6 16h0M8 16h0M9 16h0M15 16h0M24 16h0M26 16h0M27 16h0M1 17h0M5 17h0M11 17h0M15 17h0M16 17h0M21 17h0M23 17h0M24 17h0M26 17h0M6 18h0M9 18h0M10 18h0M14 18h0M17 18h0M23 18h0M25 18h0M0 19h0M3 19h0M5 19h0M7 19h0M18 19h0M20 19h0M3 20h0M5 20h0M9 20h0M11 20h0M15 20h0M17 20h0M18 20h0M20 20h0M23 20h0M24 20h0M26 20h0M0 21h0M11 21h0M13 21h0M15 21h0M16 21h0M19 21h0M21 21h0M24 21h0M25 21h0M27 21h0M0 22h0M3 22h0M4 22h0M5 22h0M7 22h0M9 22h0M10 22h0M14 22h0M19 22h0M21 22h0M24 22h0M25 22h0M26 22h0M27 22h0M0 23h0M6 23h0M7 23h0M8 23h0M10 23h0M11 23h0M14 23h0M15 23h0M1 24h0M9 24h0M10 24h0M14 24h0M18 24h0M20 24h0M24 24h0M26 24h0M3 25h0M5 25h0M10 25h0M11 25h0M13 25h0M19 25h0M22 25h0M1 26h0M6 26h0M15 26h0M17 26h0M25 26h0M2 27h0M4 27h0M7 27h0M8 27h0M9 27h0M10 27h0M13 27h0M15 27h0M21 27h0M24 27h0" stroke="currentColor" stroke-width="0.3036"/>
+<path d="M1 1h0M11 2h0M2 3h0M8 3h0M13 3h0M20 3h0M12 4h0M1 5h0M13 5h0M25 5h0M12 6h0M27 6h0M20 7h0M7 9h0M9 10h0M17 10h0M0 11h0M1 11h0M15 11h0M11 12h0M16 12h0M17 12h0M2 14h0M23 14h0M18 17h0M0 18h0M27 19h0M0 20h0M2 20h0M5 21h0M6 21h0M7 21h0M17 21h0M1 22h0M2 22h0M3 23h0M3 26h0" stroke="currentColor" stroke-width="0.4293"/>
+<path d="M15 0h0M21 9h0M9 17h0M11 26h0" stroke="currentColor" stroke-width="0.5258"/>
+<circle cx="8" cy="26" r="0.3036"/>
+</g>
+</g>
+<text x="195" y="568" font-size="50">54.91%</text>
+<text x="545" y="157" font-size="31">Random (center)</text>
+<g transform="translate(391 199)">
+<rect width="308" height="308" rx="12" fill="#040811"/>
+<g transform="translate(5.5 5.5)scale(11)" color="#c1d4e7" fill="currentColor" stroke-linecap="round">
+<path d="M6 6h0M10 6h0M11 6h0M16 6h0M17 6h0M18 6h0M19 6h0M21 6h0M6 7h0M7 7h0M8 7h0M11 7h0M13 7h0M14 7h0M16 7h0M18 7h0M21 7h0M8 8h0M11 8h0M16 8h0M18 8h0M19 8h0M6 9h0M7 9h0M10 9h0M14 9h0M15 9h0M19 9h0M8 10h0M10 10h0M11 10h0M12 10h0M6 11h0M8 11h0M13 11h0M18 11h0M6 12h0M8 12h0M11 12h0M15 12h0M21 12h0M7 13h0M11 13h0M12 13h0M18 13h0M21 13h0M10 14h0M12 14h0M14 14h0M18 14h0M20 14h0M6 15h0M7 15h0M10 15h0M11 15h0M15 15h0M17 15h0M20 15h0M8 16h0M10 16h0M16 16h0M19 16h0M21 16h0M7 17h0M10 17h0M15 17h0M17 17h0M18 17h0M19 17h0M20 17h0M15 18h0M18 18h0M21 18h0M8 19h0M10 19h0M11 19h0M13 19h0M21 19h0M6 20h0M7 20h0M13 20h0M17 20h0M19 20h0M6 21h0M7 21h0M9 21h0M10 21h0M19 21h0M21 21h0" stroke="currentColor" stroke-width="0.3036"/>
+<path d="M9 6h0M12 6h0M14 6h0M10 7h0M12 7h0M19 7h0M13 8h0M14 8h0M20 8h0M21 8h0M9 9h0M12 9h0M17 9h0M6 10h0M13 10h0M14 10h0M15 10h0M19 10h0M20 10h0M21 10h0M7 11h0M10 11h0M19 11h0M12 12h0M13 12h0M14 12h0M16 12h0M17 12h0M6 13h0M8 13h0M13 13h0M14 13h0M15 13h0M17 13h0M19 13h0M20 13h0M6 14h0M7 14h0M11 14h0M13 14h0M17 14h0M19 14h0M16 15h0M18 15h0M6 16h0M12 16h0M13 16h0M17 16h0M6 17h0M14 17h0M8 18h0M9 18h0M11 18h0M12 18h0M16 18h0M17 18h0M9 19h0M15 19h0M19 19h0M11 20h0M18 20h0M8 21h0M11 21h0M13 21h0M14 21h0" stroke="currentColor" stroke-width="0.4293"/>
+<path d="M13 6h0M20 6h0M17 7h0M20 7h0M6 8h0M7 8h0M15 8h0M17 8h0M18 9h0M7 10h0M16 11h0M10 12h0M18 12h0M19 12h0M8 14h0M9 14h0M15 14h0M9 15h0M19 15h0M7 16h0M18 16h0M21 17h0M20 18h0M6 19h0M18 19h0M10 20h0M15 20h0M12 21h0" stroke="currentColor" stroke-width="0.5258"/>
+<path d="M14 18h0M9 20h0M16 21h0" stroke="currentColor" stroke-width="0.6072"/>
+<circle cx="14" cy="11" r="0.3394"/>
+</g>
+</g>
+<text x="545" y="568" font-size="50">72.69%</text>
+<text x="895" y="157" font-size="31" fill="#55ecd0">Peak398 (adaptive)</text>
+<g transform="translate(741 199)">
+<rect width="308" height="308" rx="12" fill="#040811"/>
+<g transform="translate(5.5 5.5)scale(11)" color="#55ecd0" fill="currentColor" stroke-linecap="round">
+<circle cx="13" cy="11" r="0.1368"/>
+<circle cx="13" cy="5" r="0.1417"/>
+<circle cx="7" cy="21" r="0.1580"/>
+<circle cx="11" cy="8" r="0.1709"/>
+<circle cx="13" cy="13" r="0.1713"/>
+<circle cx="23" cy="7" r="0.1898"/>
+<circle cx="17" cy="16" r="0.2186"/>
+<circle cx="9" cy="13" r="0.2289"/>
+<circle cx="15" cy="7" r="0.2440"/>
+<circle cx="19" cy="19" r="0.2642"/>
+<circle cx="7" cy="13" r="0.2670"/>
+<circle cx="11" cy="11" r="0.2676"/>
+<circle cx="7" cy="16" r="0.2716"/>
+<circle cx="15" cy="14" r="0.2757"/>
+<circle cx="13" cy="20" r="0.2808"/>
+<circle cx="9" cy="20" r="0.2813"/>
+<circle cx="19" cy="8" r="0.2914"/>
+<circle cx="11" cy="19" r="0.2957"/>
+<circle cx="17" cy="12" r="0.3001"/>
+<circle cx="21" cy="15" r="0.3043"/>
+<circle cx="13" cy="16" r="0.3069"/>
+<circle cx="11" cy="16" r="0.3082"/>
+<circle cx="15" cy="11" r="0.3121"/>
+<circle cx="19" cy="16" r="0.3175"/>
+<circle cx="7" cy="10" r="0.3214"/>
+<circle cx="16" cy="10" r="0.3232"/>
+<circle cx="17" cy="14" r="0.3283"/>
+<circle cx="20" cy="10" r="0.3318"/>
+<circle cx="14" cy="6" r="0.3370"/>
+<circle cx="20" cy="21" r="0.3378"/>
+<circle cx="12" cy="18" r="0.3393"/>
+<circle cx="13" cy="18" r="0.3395"/>
+<circle cx="21" cy="21" r="0.3410"/>
+<circle cx="15" cy="6" r="0.3418"/>
+<circle cx="21" cy="10" r="0.3469"/>
+<circle cx="16" cy="14" r="0.3502"/>
+<circle cx="17" cy="10" r="0.3548"/>
+<circle cx="6" cy="10" r="0.3565"/>
+<circle cx="18" cy="16" r="0.3600"/>
+<circle cx="14" cy="11" r="0.3647"/>
+<circle cx="10" cy="16" r="0.3680"/>
+<circle cx="12" cy="16" r="0.3691"/>
+<circle cx="20" cy="15" r="0.3712"/>
+<circle cx="16" cy="12" r="0.3746"/>
+<circle cx="10" cy="19" r="0.3781"/>
+<circle cx="18" cy="8" r="0.3814"/>
+<circle cx="8" cy="20" r="0.3889"/>
+<circle cx="12" cy="20" r="0.3893"/>
+<circle cx="14" cy="14" r="0.3930"/>
+<circle cx="6" cy="16" r="0.3958"/>
+<circle cx="10" cy="11" r="0.3985"/>
+<circle cx="6" cy="13" r="0.3989"/>
+<circle cx="18" cy="19" r="0.4008"/>
+<circle cx="14" cy="7" r="0.4134"/>
+<circle cx="8" cy="13" r="0.4219"/>
+<circle cx="16" cy="16" r="0.4273"/>
+<circle cx="22" cy="7" r="0.4409"/>
+<circle cx="12" cy="13" r="0.4484"/>
+<circle cx="10" cy="8" r="0.4486"/>
+<circle cx="6" cy="21" r="0.4532"/>
+<circle cx="12" cy="5" r="0.4586"/>
+<circle cx="12" cy="11" r="0.4601"/>
+<circle cx="14" cy="9" r="0.4800"/>
+</g>
+</g>
+<text x="895" y="568" font-size="50" fill="#55ecd0">82.16%</text>
+<text x="1245" y="157" font-size="31">Fixed (optimized)</text>
+<g transform="translate(1091 199)">
+<rect width="308" height="308" rx="12" fill="#040811"/>
+<g transform="translate(5.5 5.5)scale(11)" color="#c1d4e7" fill="currentColor" stroke-linecap="round">
+<path d="M11 6h0M16 6h0M15 7h0M21 7h0M12 8h0M18 8h0M9 9h0M15 10h0M18 10h0M10 11h0M12 11h0M20 11h0M7 12h0M14 12h0M16 12h0M11 13h0M9 14h0M14 14h0M17 14h0M21 15h0M7 16h0M13 16h0M16 16h0M10 17h0M13 18h0M19 18h0M6 19h0M10 19h0M12 20h0M16 20h0M21 20h0M8 21h0" stroke="currentColor" stroke-width="0.9600"/>
+</g>
+</g>
+<text x="1245" y="568" font-size="50">84.21%</text>
+</g>
+</svg>
